@@ -11,16 +11,20 @@ This is a sample form for update (patch) an item ($item). The Ajax form validati
         @include ('admin::components.form.text', [
             'label' => 'Title',
             'field' => 'title',
+            'class' => 'custom-class'
             'placeholder' => 'Enter title',
             'errors' => $errors->itemErrors,
             'entity' => $item,
+            'inline' => true,
         ])
         @include ('admin::components.form.order', [
             'errors' => $errors->itemErrors,
             'next' => $item->sort_order,
+            'inline' => true,
         ])
         @include ('admin::components.form.submit', [
             'button' => 'Update item',
             'type' => 'success',
+            'inline' => true,
         ])
     </form>
