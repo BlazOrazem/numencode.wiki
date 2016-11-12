@@ -1,1 +1,0 @@
-Numencode is an open source project designed to provide powerful content management system for websites.
