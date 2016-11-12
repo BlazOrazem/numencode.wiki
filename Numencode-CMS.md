@@ -1,5 +1,3 @@
-# Numencode - Content Management System
-
 **Numencode** is a web application, based on Laravel framework 5.3, that allows publishing, editing and modifying 
 content, organizing, deleting as well as maintenance from a central interface.
 
