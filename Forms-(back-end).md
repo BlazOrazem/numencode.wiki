@@ -2,7 +2,10 @@ Forms can be easily built with template components, located in modules\Admin\Res
 
 This is a sample form for update (patch) an item ($item). The Ajax form validation can be achieved by adding 'form-validate' class to a form. It also requires to have some modifications done in controller. Let's take a look at the form first:
 
-    <form method="POST" action="{{ route('sampleRoute.name', [$item]) }}" class="form-horizontal form-validate">
+    <form method="POST" 
+        action="{{ route('sampleRoute.name', [$item]) }}" 
+        class="form-horizontal form-validate"
+    >
         {{ csrf_field() }}
         {{ method_field('patch') }}
         @include ('admin::components.form.text', [
