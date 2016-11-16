@@ -21,8 +21,8 @@ Let's take a look at the form first:
         @include ('admin::components.form.checkbox', [
             'label'     => 'Checkbox',
             'field'     => 'is_checkbox',
-            'type'      => 'success',
             'isChecked' => $item->is_admin,
+            'type'      => 'success',
             'inline'    => true,
         ])
         @include ('admin::components.form.order', [
@@ -54,6 +54,22 @@ Set item object (optional, usually used on form for item update):
 <pre><code>'entity' => $item,</code></pre>
 Set custom error bag (optional, default: $errors):
 <pre><code>'errors' => $errors->itemErrors,</code></pre>
+Set form layout to inline (optional):
+<pre><code>'inline' => true,</code></pre>
+Close the form group:
+<pre><code>])</code></pre>
+
+##Checkbox field
+Open the checkbox field form group:
+<pre><code>@include ('admin::components.form.checkbox', [</code></pre>
+Set label text (optional):
+<pre><code>'label' => 'Checkbox',</code></pre>
+Set input field name:
+<pre><code>'field' => 'is_checkbox',</code></pre>
+Set item boolean property (optional, usually used on form for item update):
+<pre><code>'isChecked' => $item->is_checkbox,</code></pre>
+Set the checkbox type/color (optional, default: success):
+<pre><code>'type' => 'success',</code></pre>
 Set form layout to inline (optional):
 <pre><code>'inline' => true,</code></pre>
 Close the form group:
