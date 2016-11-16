@@ -12,10 +12,17 @@ Let's take a look at the form first:
         @include ('admin::components.form.text', [
             'label' => 'Title',
             'field' => 'title',
-            'class' => 'custom-class'
+            'class'       => 'custom-class'
             'placeholder' => 'Enter title',
             'entity' => $item,
             'errors' => $errors->itemErrors,
+            'inline' => true,
+        ])
+        @include ('admin::components.form.checkbox', [
+            'label' => 'Checkbox',
+            'field' => 'is_checkbox',
+            'type' => 'success',
+            'isChecked' => $item->is_admin,
             'inline' => true,
         ])
         @include ('admin::components.form.order', [
