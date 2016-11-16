@@ -10,13 +10,13 @@ Let's take a look at the form first:
         {{ csrf_field() }}
         {{ method_field('patch') }}
         @include ('admin::components.form.text', [
-            'label' => 'Title',
-            'field' => 'title',
+            'label'       => 'Title',
+            'field'       => 'title',
             'class'       => 'custom-class'
             'placeholder' => 'Enter title',
-            'entity' => $item,
-            'errors' => $errors->itemErrors,
-            'inline' => true,
+            'entity'      => $item,
+            'errors'      => $errors->itemErrors,
+            'inline'      => true,
         ])
         @include ('admin::components.form.checkbox', [
             'label' => 'Checkbox',
