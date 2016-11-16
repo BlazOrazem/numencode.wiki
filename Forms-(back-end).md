@@ -19,20 +19,20 @@ Let's take a look at the form first:
             'inline'      => true,
         ])
         @include ('admin::components.form.checkbox', [
-            'label' => 'Checkbox',
-            'field' => 'is_checkbox',
-            'type' => 'success',
+            'label'     => 'Checkbox',
+            'field'     => 'is_checkbox',
+            'type'      => 'success',
             'isChecked' => $item->is_admin,
-            'inline' => true,
+            'inline'    => true,
         ])
         @include ('admin::components.form.order', [
             'sortOrder' => $item->sort_order,
-            'errors' => $errors->itemErrors,
-            'inline' => true,
+            'errors'    => $errors->itemErrors,
+            'inline'    => true,
         ])
         @include ('admin::components.form.submit', [
             'button' => 'Update item',
-            'type' => 'success',
+            'type'   => 'success',
             'inline' => true,
         ])
     </form>
