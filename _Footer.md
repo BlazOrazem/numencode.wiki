@@ -1,1 +1,1 @@
-Copyright &copy; 2016 numencode<sup>&trade;</sup> All rights reserved.
+Copyright (c) 2015-2019 Blaž Oražem
